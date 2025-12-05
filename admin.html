@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel - TechZone</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">TechZone Admin</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="admin-section">
+    <div class="admin-header">
+      <h1>Product Management</h1>
+      <button class="buy-btn" onclick="addProduct()">+ Add Product</button>
+    </div>
+
+    <div class="admin-products" id="productContainer">
+      <div class="admin-card">
+        <img src="images/laptop1.jpg" alt="Laptop">
+        <h3>Ultra Thin Laptop Pro</h3>
+        <p>$899</p>
+        <div class="admin-actions">
+          <button onclick="editProduct(this)">Edit</button>
+          <button onclick="deleteProduct(this)">Delete</button>
+        </div>
+      </div>
+
+      <div class="admin-card">
+        <img src="images/phone1.jpg" alt="Phone">
+        <h3>Smartphone Pro Max</h3>
+        <p>$699</p>
+        <div class="admin-actions">
+          <button onclick="editProduct(this)">Edit</button>
+          <button onclick="deleteProduct(this)">Delete</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function addProduct() {
+      let container = document.getElementById('productContainer');
+      let newCard = document.createElement('div');
+      newCard.className = 'admin-card';
+      newCard.innerHTML = `
+        <img src="images/placeholder.png" alt="New Product">
+        <h3>New Product</h3>
+        <p>$0</p>
+        <div class="admin-actions">
+          <button onclick="editProduct(this)">Edit</button>
+          <button onclick="deleteProduct(this)">Delete</button>
+        </div>`;
+      container.appendChild(newCard);
+    }
+
+    function editProduct(btn) {
+      let card = btn.parentElement.parentElement;
+      let newName = prompt("Enter new product name:", card.querySelector('h3').innerText);
+      let newPrice = prompt("Enter new price:", card.querySelector('p').innerText.replace('$',''));
+      if(newName) card.querySelector('h3').innerText = newName;
+      if(newPrice) card.querySelector('p').innerText = `$${newPrice}`;
+    }
+
+    function deleteProduct(btn) {
+      if(confirm("Are you sure to delete this product?")) {
+        btn.parentElement.parentElement.remove();
+      }
+    }
+  </script>
+</body>
+</html>

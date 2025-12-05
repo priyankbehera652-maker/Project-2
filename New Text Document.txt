@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechZone</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">TechZone</div>
+    <div class="search-box">
+      <input type="text" placeholder="Search products...">
+      <button>🔍</button>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">🛒 Cart</a></li>
+        <li><a href="login-signup.html">Login / Signup</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to TechZone</h1>
+    <p>Your one-stop Apple-style e-commerce store!</p>
+    <a href="products.html" class="buy-btn">Shop Now</a>
+  </section>
+</body>
+</html>

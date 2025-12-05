@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - TechZone</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">TechZone</div>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search for mobiles, laptops, accessories...">
+      <button onclick="searchProducts()">🔍</button>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cart.html">🛒 Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="products-layout">
+    <aside class="product-sidebar">
+      <h3>Filters</h3>
+      <div class="filter-box">
+        <h4>Price</h4>
+        <ul>
+          <li><input type="checkbox"> Under $100</li>
+          <li><input type="checkbox"> $100 - $300</li>
+          <li><input type="checkbox"> $300 - $700</li>
+          <li><input type="checkbox"> Above $700</li>
+        </ul>
+      </div>
+      <div class="filter-box">
+        <h4>Brand</h4>
+        <ul>
+          <li><input type="checkbox"> Samsung</li>
+          <li><input type="checkbox"> Apple</li>
+          <li><input type="checkbox"> Sony</li>
+          <li><input type="checkbox"> Dell</li>
+          <li><input type="checkbox"> HP</li>
+        </ul>
+      </div>
+    </aside>
+
+    <div class="product-list">
+      <div class="product-item">
+        <img src="images/phone1.jpg">
+        <div class="info">
+          <h3>Smartphone Pro Max</h3>
+          <p class="rating">⭐⭐⭐⭐⭐ (1,240)</p>
+          <p class="price">$699 <span class="mrp">$849</span> <span class="off">18% OFF</span></p>
+          <a href="product-details.html" class="btn-sm">View</a>
+        </div>
+      </div>
+
+      <div class="product-item">
+        <img src="images/laptop1.jpg">
+        <div class="info">
+          <h3>Ultra Thin Laptop</h3>
+          <p class="rating">⭐⭐⭐⭐☆ (3,420)</p>
+          <p class="price">$899 <span class="mrp">$1099</span> <span class="off">20% OFF</span></p>
+          <a href="product-details.html" class="btn-sm">View</a>
+        </div>
+      </div>
+
+      <div class="product-item">
+        <img src="images/headphones1.jpg">
+        <div class="info">
+          <h3>Wireless Headphones</h3>
+          <p class="rating">⭐⭐⭐⭐⭐ (7,820)</p>
+          <p class="price">$129 <span class="mrp">$199</span> <span class="off">35% OFF</span></p>
+          <a href="product-details.html" class="btn-sm">View</a>
+        </div>
+      </div>
+
+      <div class="product-item">
+        <img src="images/camera1.jpg">
+        <div class="info">
+          <h3>Digital Camera HD</h3>
+          <p class="rating">⭐⭐⭐⭐⭐ (2,530)</p>
+          <p class="price">$499 <span class="mrp">$650</span> <span class="off">23% OFF</span></p>
+          <a href="product-details.html" class="btn-sm">View</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
